@@ -2,7 +2,7 @@
 
 For this project I did a user access review on a made-up retail company. I went through their HR data and account exports, found 11 access problems, figured out what was causing them, redesigned their offboarding process, and then automated the review so it could be run again.
 
-Redbud Resale Co. isn't real. All the names and data are fictional.
+Redbud Resale Co. isn't real. All of the names and data are fictional.
 
 ## Why I did this
 
